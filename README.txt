@@ -1,0 +1,1 @@
+Render 배포: GitHub 저장소에 이 폴더의 파일을 올리고 Render Web Service를 연결하세요. Python 런타임, Build Command: python --version, Start Command: python server.py, Environment: NEXON_API_KEY = 넥슨 Open API에서 발급받은 키. 키를 HTML이나 GitHub에 넣지 마세요. 실제 API 호출은 키가 없어 미검증입니다. 공개 전 캐릭터별 위치와 기존 헤어 제거를 확인하세요. 믹스 염색은 두 PNG의 색상 혼합 근사입니다.
